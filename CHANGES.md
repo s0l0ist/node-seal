@@ -32,7 +32,7 @@ For changes to the underlying library, see the
   [pool API reference](docs/memory-pools.md).
 - Added native SEAL benchmarks to compare against Wasm results.
 - Standardized benchmark commands: `build:bench:native`, `build:bench:wasm`,
-  `bench:native`, and `bench:wasm`. See [benchmarks](BENCHMARK.md).
+  `bench:native`, and `bench:wasm`.
 - Maintenance: organized the Wasm bindings into smaller files by API area.
 
 ## Version 7.0.0
