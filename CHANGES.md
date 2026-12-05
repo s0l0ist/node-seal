@@ -5,7 +5,9 @@ For changes to the underlying library, see the
 
 ## Version 7.1.0
 
-- Updated Microsoft SEAL to 4.7.2.
+- Updated Microsoft SEAL to 4.7.3.
+- Both Wasm package variants use SEAL intrinsics and require a WebAssembly
+  runtime with SIMD128 support.
 - Improved Base64 conversion performance, with roughly doubled throughput for
   larger payloads in local Wasm benchmarks.
 - Base64 loading now rejects malformed input, including invalid characters and
